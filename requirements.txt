@@ -1,0 +1,5 @@
+huggingface_hub>=1.9.2,<2.0
+llama-cpp-python>=0.2.90
+numpy>=1.26
+pandas>=2.0
+torch>=2.1

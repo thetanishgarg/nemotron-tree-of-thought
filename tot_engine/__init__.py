@@ -26,6 +26,8 @@ from tot_engine.generator import ThoughtGenerator
 from tot_engine.scorer import ThoughtScorer
 from tot_engine.beam_search import BeamSearchEngine, SearchResult
 from tot_engine.synthesizer import AnswerSynthesizer
+from tot_engine.gguf_llm import GGUFLLM
+from tot_engine.hybrid_solver import HybridSolver, SolverResult
 
 __all__ = [
     "TreeNode",
@@ -34,6 +36,9 @@ __all__ = [
     "BeamSearchEngine",
     "SearchResult",
     "AnswerSynthesizer",
+    "GGUFLLM",
+    "HybridSolver",
+    "SolverResult",
 ]
 
 __version__ = "0.1.0"
